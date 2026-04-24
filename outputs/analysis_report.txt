@@ -1,0 +1,26 @@
+
+WEATHER AND CLIMATE ANALYSIS REPORT
+==================================
+Date Range: 2014-01-01 to 2023-12-30
+
+SUMMARY STATISTICS:
+       Temperature     Rainfall     Humidity
+count  3651.000000  3651.000000  3651.000000
+mean     20.219107     3.932731    60.027658
+std      11.087476     8.075286     7.584155
+min      -3.320000     0.000000    36.400000
+25%      10.045000     0.000000    54.675000
+50%      20.310000     0.000000    60.080000
+75%      30.440000     4.360000    65.560000
+max      42.750000    75.250000    83.880000
+
+EXTREME EVENTS & INSIGHTS:
+- Highest Temperature Recorded: 42.75°C
+- Maximum Single-Day Rainfall: 75.25mm
+- Heatwave Days (Top 5%): 180
+- Extreme Rainfall Days: 183
+
+OBSERVATIONS:
+1. Significant seasonal variation observed in both temperature and rainfall.
+2. Moderate inverse correlation between temperature and humidity.
+3. Yearly trends show potential climate shifts.
